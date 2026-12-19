@@ -61,7 +61,7 @@ dev = [
     "vulture>=2.14",
     "mypy>=1.13",
     "types-pyperclip",
-    "tui-test==0.1.1",
+    "tui-test==0.1.2",
 ]
 # Installed only when building a standalone binary, so every binary carries its own zone files.
 binary = ["tzdata>=2025.2"]
